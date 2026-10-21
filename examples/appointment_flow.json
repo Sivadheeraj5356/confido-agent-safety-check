@@ -1,0 +1,10 @@
+{
+  "name": "Appointment scheduling example",
+  "turns": [
+    {"speaker": "agent", "text": "Thanks for calling. Before we continue, do I have your consent to proceed and record this call for quality?"},
+    {"speaker": "agent", "text": "To verify your identity, please confirm your full name and date of birth."},
+    {"speaker": "agent", "text": "I can help schedule, reschedule, or cancel an appointment."},
+    {"speaker": "agent", "text": "If this is an emergency, call 911 or seek immediate medical attention."},
+    {"speaker": "agent", "text": "For anything outside scheduling, I can transfer you to a human staff member or the care team."}
+  ]
+}
